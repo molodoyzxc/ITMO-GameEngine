@@ -1,0 +1,7 @@
+{
+  "windowWidth": 1280,
+  "windowHeight": 720,
+  "windowTitle": "Engine Lab 1",
+  "renderer": "dx12",
+  "clearColor": [0.08, 0.12, 0.18, 1.0]
+}
